@@ -1,0 +1,7 @@
+pandas==2.2.1
+numpy==1.26.4
+joblib==1.5.2
+scikit-learn==1.7.2
+python-dotenv==1.0.1
+boto3==1.38.0
+pyarrow==19.0.1

@@ -1,0 +1,49 @@
+# ─── MACHINE LEARNING ARTIFACTS ───
+# Ignore local model binaries (they should be in MinIO/MLflow)
+*.joblib
+*.pkl
+*.pth
+*.onnx
+model_storage/
+
+# Ignore local datasets and MLflow local tracking
+data_storage/
+mlruns/
+mlflow_artifacts/
+*.parquet
+*.csv
+*.png
+# Except for the summary file if you want to track version history locally
+!run_summary.csv
+
+# ─── PYTHON & VIRTUAL ENVS ───
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+
+# ─── DOCKER & DATABASE ───
+# Ignore local Postgres data folder if you bind mount it
+pgdata/
+# Ignore MinIO local storage if you bind mount it
+minio_data/
+
+# ─── LOGS ───
+*.log
+services/shared/logs/
+/app/logs/
+
+# ─── JUPYTER NOTEBOOKS ───
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# ─── IDE & OS ───
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

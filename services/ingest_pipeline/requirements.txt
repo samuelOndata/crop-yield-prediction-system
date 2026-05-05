@@ -1,0 +1,9 @@
+pandas==2.2.1
+numpy==1.26.4
+joblib==1.5.2
+kagglehub>=0.3.0
+requests==2.31.0
+python-dotenv==1.0.1
+packaging>=24.1
+boto3==1.38.0
+pyarrow==19.0.1

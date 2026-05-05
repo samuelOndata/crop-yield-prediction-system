@@ -1,0 +1,17 @@
+# Web Framework
+streamlit>=1.30.0
+
+# API Communication
+requests==2.31.0
+httpx>=0.25.0
+
+# Data Handling (to match your pipeline's Silver/Gold layers)
+pandas==2.2.1
+numpy==1.26.4
+pyarrow==19.0.1
+
+# Visualization (optional but common for ML UIs)
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+python-dotenv==1.0.1
