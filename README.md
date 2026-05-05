@@ -110,6 +110,7 @@ docker-compose up --build -d
    *   **UI:** Access the dashboard at `http://localhost:8501`
    *   **S3 Bucket:** Access the object storage at `http://localhost:9001/`
    *   **API:** Access the local api at `http://localhost:8001/`
+   *   **Stop Process:** To shutdown all containers `docker compose down`
 
 ---
 

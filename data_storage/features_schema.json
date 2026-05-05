@@ -1,0 +1,1 @@
+{"feature_columns": ["crop", "season", "state", "avg_temperature", "total_rainfall", "avg_solar_radiation", "avg_humidity", "clay_content", "nitrogen", "ph", "organic_carbon"], "target": "yield"}

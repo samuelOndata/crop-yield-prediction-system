@@ -2,7 +2,7 @@
 pages/1_monitoring.py  –  CropYield AI
 Monitoring: KPIs, charts, full predictions table
 """
-
+import os
 import requests
 import pandas as pd
 import numpy as np
@@ -11,9 +11,13 @@ import plotly.express as px
 import plotly.graph_objects as go
 from datetime import datetime, timezone
 
-API_BASE       = "http://inference_api:8000"
-DASHBOARD_PASS = "cropfield2024"
-ROWS_PER_PAGE  = 25
+API_BASE = "http://inference_api:8000"
+ROWS_PER_PAGE = 25
+DASHBOARD_PASS = "testpassword"
+
+if not DASHBOARD_PASS:
+    st.error("CRITICAL: DASHBOARD_PASS not found in environment variables.")
+    st.stop()
 
 # ─────────────────────────────────────────────
 # Page config
